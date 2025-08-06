@@ -1,0 +1,146 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: radial-gradient(ellipse at top, #0a0f33 0%, #000010 100%);
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Hero Section */
+header {
+  text-align: center;
+  padding-top: 10vh;
+}
+
+.hero {
+  padding: 2rem;
+}
+
+.headline {
+  font-size: 4rem;
+  background: linear-gradient(90deg, #00c9ff, #92fe9d);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: bounceIn 1.5s ease-out;
+}
+
+.tagline {
+  font-size: 1.5rem;
+  margin: 1rem 0 2rem;
+  color: #ccefff;
+}
+
+/* Destination Buttons */
+.destination-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.destination {
+  text-align: center;
+  max-width: 160px;
+}
+
+.btn {
+  background-color: #00c9ff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #92fe9d;
+  transform: scale(1.05);
+}
+
+.destination img {
+  width: 100px;
+  height: 100px;
+  margin-top: 0.5rem;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.destination img:hover {
+  transform: scale(1.1);
+}
+
+/* Login Section */
+.login-section {
+  margin-top: 3rem;
+}
+
+.login-section h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
+.login-section input {
+  padding: 0.6rem;
+  margin: 0.5rem;
+  width: 220px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.login-buttons {
+  margin-top: 1rem;
+}
+
+/* Footer */
+footer {
+  background-color: rgba(0, 0, 20, 0.8);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.95rem;
+  color: #aaa;
+  position: relative;
+  margin-top: 3rem;
+}
+
+footer a {
+  color: #8be9ff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Headline Animation */
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
